@@ -1,6 +1,6 @@
-# HW
+# git-merge-rebase-exercises
 
-課程作業分支，收錄測試資料、圖資料與驗證腳本。
+Git merge／rebase 課程練習，收錄提交圖、資料合併結果與自動驗證腳本。
 
 ## 專案導覽與使用方式
 
@@ -16,4 +16,4 @@
 
 本文件依公開主分支的目錄、既有文件與可讀取原始碼整理。上述指令與操作流程尚待實際環境驗證。
 
-[GitHub 專案](https://github.com/southdog0311/HW)
+[GitHub 專案](https://github.com/southdog0311/git-merge-rebase-exercises)
