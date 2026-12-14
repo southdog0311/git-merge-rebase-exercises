@@ -3,7 +3,7 @@ set -e
 
 GITHUB_URL=`cat url.txt`
 PROJECT_BRANCH=test
-git clone $GITHUB_URL
+git clone "$GITHUB_URL" HW
 cd HW
 cat data/graph.txt
 git checkout $PROJECT_BRANCH
